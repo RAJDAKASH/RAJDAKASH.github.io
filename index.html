@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Akash Raj, Senior SDET</title>
-<meta name="description" content="Akash Raj is a Senior SDET at Uniphore who builds test automation for data platforms, APIs, web and mobile apps.">
+<meta name="description" content="Akash Raj is a Senior SDET at Uniphore who builds automation frameworks and shared tooling for engineering teams.">
 <link rel="canonical" href="https://rajdakash.github.io/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Akash Raj, Senior SDET">
-<meta property="og:description" content="Test automation for data platforms, APIs, web and mobile apps.">
+<meta property="og:description" content="Automation frameworks and shared tooling for engineering teams.">
 <meta property="og:url" content="https://rajdakash.github.io/">
 <meta property="og:image" content="https://rajdakash.github.io/preview.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -60,22 +60,22 @@ footer{border-top:1px solid var(--line);padding:2.5rem 0 4rem}footer p{margin:0}
 <nav aria-label="Main"><a href="#top">Akash Raj</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a></nav>
 <main id="top">
 <header>
-<h1>I build test automation for web, mobile, APIs and data.</h1>
-<p>I'm Akash Raj, a Senior SDET at <a href="https://www.uniphore.com/">Uniphore</a> in Bangalore, India. Before that, I worked at Swiggy, Informatica and Infosys.</p>
+<h1>I build the automation frameworks teams rely on.</h1>
+<p>I'm Akash Raj, a Senior SDET at <a href="https://www.uniphore.com/">Uniphore</a> in Bangalore, India. I own my team's automation framework: its design, its shared components, and the skills that let everyone contribute. The work spans UI and API automation for AI agents. Before that, I worked at Swiggy, Informatica and Infosys.</p>
 <div class="links"><a href="https://github.com/RAJDAKASH">GitHub</a><a href="https://www.linkedin.com/in/akash-r-7a422117a/">LinkedIn</a></div>
 </header>
 <section id="projects" aria-labelledby="h-projects">
 <h2 id="h-projects">Projects</h2>
-<p class="intro">A test is only useful if it fails when the code is wrong. For the first four projects, the code was broken on purpose to check that the tests noticed.</p>
+<p class="intro">Each project is a small automation framework with reusable parts. For the first four, the code was broken on purpose to prove that the checks work.</p>
 <article class="project">
 <div><h3><a href="https://github.com/RAJDAKASH/playwright-store-tests">Playwright store tests</a></h3>
-<p>Seventeen end-to-end tests for a working online store: sign-in, search, cart, checkout, slow networks and accessibility. They run in Chromium, Firefox, WebKit and a mobile-sized browser.</p>
+<p>A shared page object and a fixture that signs in through the API support 17 end-to-end tests of a working online store: sign-in, search, cart, checkout, slow networks and accessibility. They run in Chromium, Firefox, WebKit and a mobile-sized browser.</p>
 <p class="meta">JavaScript, Playwright, axe</p></div>
 <dl class="proof"><dt>What was broken</dt><dd>The guard against sending an order twice was removed</dd><dt>What the tests said</dt><dd><span class="bad">Expected 1 order request, received 2</span> in <code>submitting twice places one order</code></dd><dt>With the correct code</dt><dd class="good">All 17 pass in all four browser setups</dd></dl>
 </article>
 <article class="project">
 <div><h3><a href="https://github.com/RAJDAKASH/cypress-data-explorer-tests">Cypress data explorer tests</a></h3>
-<p>Eleven tests that compare a data table with its source rows. They cover filtering, sorting, paging, CSV export, missing values and slow or failed requests.</p>
+<p>Custom commands that any test can reuse compare a data table with its source rows, in 11 tests. They cover filtering, sorting, paging, CSV export, missing values and slow or failed requests.</p>
 <p class="meta">JavaScript, Cypress</p></div>
 <dl class="proof"><dt>What was broken</dt><dd>The check that ignores late answers was removed</dd><dt>What the tests said</dt><dd><span class="bad">Expected rows from South, found North</span> in <code>ignores a slow old answer that arrives after a newer one</code></dd><dt>With the correct code</dt><dd class="good">All 11 pass</dd></dl>
 </article>
@@ -101,7 +101,7 @@ footer{border-top:1px solid var(--line);padding:2.5rem 0 4rem}footer p{margin:0}
 <section id="experience" aria-labelledby="h-experience">
 <h2 id="h-experience">Experience</h2>
 <article class="job"><div><h3>Uniphore</h3><p class="meta">Senior SDET</p></div>
-<ul><li>Automate browser tests in JavaScript with Cypress and Playwright.</li></ul></article>
+<ul><li>Own the automation framework, from its design to its upkeep.</li><li>Create shared components and skills that teammates plug into their own work.</li><li>Automate AI agents through the UI and the API, using Cypress and Playwright in JavaScript.</li></ul></article>
 <article class="job"><div><h3>Swiggy</h3><p class="meta">Senior SDET</p></div>
 <ul><li>Owned testing of the cart and order-tracking pages, across the API and the Android and iOS apps.</li><li>Automated mobile tests with Appium and BrowserStack, and API tests with Rest Assured and TestNG.</li><li>Ran sprints as Scrum Master, handled production deployments with Jenkins, and demoed features to leadership.</li></ul></article>
 <article class="job"><div><h3>Informatica</h3><p class="meta">Quality Assurance Engineer</p></div>
