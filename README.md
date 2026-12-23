@@ -36,6 +36,12 @@ npm start     # http://127.0.0.1:4173
 npm test
 ```
 
+To check the deployed site instead of the local copy:
+
+```
+SITE_URL=https://rajdakash.github.io npm test
+```
+
 ## Fonts
 
 Geist, Geist Mono and Instrument Serif, used under the SIL Open Font License. The licence text is in `site/fonts/LICENSE.txt`.
