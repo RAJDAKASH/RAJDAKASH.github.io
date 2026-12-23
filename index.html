@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Akash Raj, Senior SDET</title>
+<meta name="description" content="Akash Raj is a Senior SDET at Uniphore who builds test automation for data platforms, APIs, web and mobile apps.">
+<link rel="canonical" href="https://rajdakash.github.io/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Akash Raj, Senior SDET">
+<meta property="og:description" content="Test automation for data platforms, APIs, web and mobile apps.">
+<meta property="og:url" content="https://rajdakash.github.io/">
+<meta property="og:image" content="https://rajdakash.github.io/preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light dark">
+<style>
+:root{--bg:#fff;--panel:#eef4f5;--ink:#14212a;--soft:#4d5d69;--line:#d3dde1;--accent:#0b5563;--bad:#a8321f;--good:#1c6b3f}
+@media (prefers-color-scheme:dark){:root{--bg:#10181e;--panel:#18242c;--ink:#e9eff2;--soft:#a5b4be;--line:#2d3c46;--accent:#7bcbdc;--bad:#ff9d8a;--good:#86d6a5}}
+*{box-sizing:border-box}
+html{scroll-padding-top:1rem}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.0625rem/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:68rem;margin:auto;padding:0 1.5rem}
+a{color:var(--accent);text-underline-offset:.2em}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:2px}
+h1,h2,h3{line-height:1.2;text-wrap:balance;margin:0}
+nav{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;padding:1.5rem 0}
+nav a{text-decoration:none}nav a:hover{text-decoration:underline}
+nav a:first-child{margin-right:auto;font-weight:650;color:var(--ink)}
+header{padding:4rem 0 4.5rem}
+h1{font-size:clamp(2.2rem,6vw,4rem);line-height:1.06;letter-spacing:-.03em;max-width:16ch}
+header p{font-size:1.2rem;color:var(--soft);max-width:41rem;margin:1.5rem 0 0}
+.links{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:2rem}
+.links a{padding:.6rem 1.1rem;border:1px solid var(--accent);border-radius:.4rem;text-decoration:none;font-weight:600}
+.links a:first-child{background:var(--accent);color:var(--bg)}
+section{padding:4rem 0;border-top:1px solid var(--line)}
+h2{font-size:1.75rem;letter-spacing:-.015em}
+.intro{color:var(--soft);max-width:41rem;margin:.6rem 0 0}
+.project{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:1.5rem 3rem;margin-top:3rem;align-items:start}
+h3{font-size:1.25rem}
+.project p{margin:.6rem 0 0}
+.meta{color:var(--soft);font-size:.95rem}
+.proof{background:var(--panel);border-radius:.5rem;padding:1.25rem 1.4rem;margin:0}
+.proof dt{color:var(--soft);font-size:.9rem}
+.proof dd{margin:0 0 .9rem}.proof dd:last-child{margin:0}
+code{font:0.9em ui-monospace,SFMono-Regular,Menlo,monospace;overflow-wrap:anywhere}
+.bad{color:var(--bad);font-weight:600}.good{color:var(--good);font-weight:600}
+.job{display:grid;grid-template-columns:15rem minmax(0,1fr);gap:.5rem 3rem;margin-top:2.5rem}
+.job p{margin:.2rem 0 0}
+.job ul{margin:0;padding-left:1.1rem;max-width:42rem}.job li+li{margin-top:.4rem}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:3rem}
+.cols dl{margin:1.25rem 0 0}.cols dt{color:var(--soft);font-size:.95rem}.cols dd{margin:0 0 .8rem}
+footer{border-top:1px solid var(--line);padding:2.5rem 0 4rem}footer p{margin:0}
+@media (max-width:48rem){header{padding:2rem 0 3rem}section{padding:3rem 0}.project,.job,.cols{grid-template-columns:minmax(0,1fr)}.cols{gap:2.5rem}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav aria-label="Main"><a href="#top">Akash Raj</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a></nav>
+<main id="top">
+<header>
+<h1>I build test automation for web, mobile, APIs and data.</h1>
+<p>I'm Akash Raj, a Senior SDET at <a href="https://www.uniphore.com/">Uniphore</a> in Bangalore, India. Before that, I worked at Swiggy, Informatica and Infosys.</p>
+<div class="links"><a href="https://github.com/RAJDAKASH">GitHub</a><a href="https://www.linkedin.com/in/akash-r-7a422117a/">LinkedIn</a></div>
+</header>
+<section id="projects" aria-labelledby="h-projects">
+<h2 id="h-projects">Projects</h2>
+<p class="intro">A test is only useful if it fails when the code is wrong. For the first four projects, the code was broken on purpose to check that the tests noticed.</p>
+<article class="project">
+<div><h3><a href="https://github.com/RAJDAKASH/playwright-store-tests">Playwright store tests</a></h3>
+<p>Seventeen end-to-end tests for a working online store: sign-in, search, cart, checkout, slow networks and accessibility. They run in Chromium, Firefox, WebKit and a mobile-sized browser.</p>
+<p class="meta">JavaScript, Playwright, axe</p></div>
+<dl class="proof"><dt>What was broken</dt><dd>The guard against sending an order twice was removed</dd><dt>What the tests said</dt><dd><span class="bad">Expected 1 order request, received 2</span> in <code>submitting twice places one order</code></dd><dt>With the correct code</dt><dd class="good">All 17 pass in all four browser setups</dd></dl>
+</article>
+<article class="project">
+<div><h3><a href="https://github.com/RAJDAKASH/cypress-data-explorer-tests">Cypress data explorer tests</a></h3>
+<p>Eleven tests that compare a data table with its source rows. They cover filtering, sorting, paging, CSV export, missing values and slow or failed requests.</p>
+<p class="meta">JavaScript, Cypress</p></div>
+<dl class="proof"><dt>What was broken</dt><dd>The check that ignores late answers was removed</dd><dt>What the tests said</dt><dd><span class="bad">Expected rows from South, found North</span> in <code>ignores a slow old answer that arrives after a newer one</code></dd><dt>With the correct code</dt><dd class="good">All 11 pass</dd></dl>
+</article>
+<article class="project">
+<div><h3><a href="https://github.com/RAJDAKASH/data-query-tests">Data query tests</a></h3>
+<p>Queries join a SQLite database, a Parquet file and a CSV file. Fifteen tests check for wrong results, hidden copies, slow scans and schema changes.</p>
+<p class="meta">Python, pytest, DuckDB</p></div>
+<dl class="proof"><dt>What was broken</dt><dd>The layer copied the orders into its own table</dd><dt>What the tests said</dt><dd><span class="bad">5 of 15 failed</span>, including <code>test_layer_stores_no_tables_of_its_own</code></dd><dt>With the correct code</dt><dd class="good">All 15 pass</dd></dl>
+</article>
+<article class="project">
+<div><h3><a href="https://github.com/RAJDAKASH/cart-api-tests">Cart API tests</a></h3>
+<p>Twenty-one tests for a shopping cart API. They cover invalid requests, safe retries, and twenty parallel requests competing for a limit of ten.</p>
+<p class="meta">Java, Rest Assured, TestNG</p></div>
+<dl class="proof"><dt>What was broken</dt><dd>The lock that protects the cart was removed, with a short delay added</dd><dt>What the tests said</dt><dd><span class="bad">Expected 10 items, found 20</span> in <code>parallelAddsNeverPassTheLimit</code></dd><dt>With the correct code</dt><dd class="good">All 21 pass</dd></dl>
+</article>
+<article class="project">
+<div><h3><a href="https://github.com/RAJDAKASH/TheEastMart">TheEastMart</a></h3>
+<p>A browser automation framework for an e-commerce site. When a test fails, a small text classifier estimates whether the failure is a valid defect.</p>
+<p class="meta">Java, Selenium, TestNG, Docker, OpenNLP</p></div>
+<dl class="proof"><dt>What was checked</dt><dd>Ten error messages the classifier had never seen</dd><dt>Result</dt><dd>7 of 10 classified correctly</dd><dt>Main limit</dt><dd>It learned from only 29 short messages, so it is a demonstration, not a replacement for a person</dd></dl>
+</article>
+</section>
+<section id="experience" aria-labelledby="h-experience">
+<h2 id="h-experience">Experience</h2>
+<article class="job"><div><h3>Uniphore</h3><p class="meta">Senior SDET</p></div>
+<ul><li>Automate browser tests in JavaScript with Cypress and Playwright.</li></ul></article>
+<article class="job"><div><h3>Swiggy</h3><p class="meta">Senior SDET</p></div>
+<ul><li>Owned testing of the cart and order-tracking pages, across the API and the Android and iOS apps.</li><li>Automated mobile tests with Appium and BrowserStack, and API tests with Rest Assured and TestNG.</li><li>Ran sprints as Scrum Master, handled production deployments with Jenkins, and demoed features to leadership.</li></ul></article>
+<article class="job"><div><h3>Informatica</h3><p class="meta">Quality Assurance Engineer</p></div>
+<ul><li>Automated tests for cloud data migration and mapping with Java, Selenium and Rest Assured, using Docker and Selenium Grid.</li><li>Moved PowerCenter assets to the cloud on AWS and Azure, ran ETL jobs, and used Kibana to analyse logs.</li><li>Owned features end to end, from gathering requirements to the final demo.</li></ul></article>
+<article class="job"><div><h3>Infosys</h3><p class="meta">Test Analyst</p></div>
+<ul><li>Designed data-driven and behaviour-driven automation frameworks for web, API and mobile apps in insurance and telecom.</li><li>Led a team of four, writing test plans and reviewing test cases.</li><li>Ran mobile tests on cloud devices through Jenkins.</li><li>Won a hackathon with a framework that classifies defects automatically, and an Insta Award for teamwork and learning Appium quickly.</li></ul></article>
+</section>
+<section id="skills" aria-label="Skills and education">
+<div class="cols">
+<div><h2>Skills</h2><dl>
+<dt>Languages</dt><dd>Java, JavaScript, Python, SQL</dd>
+<dt>Web and mobile</dt><dd>Playwright, Cypress, Selenium, Appium, Cucumber, BrowserStack</dd>
+<dt>API</dt><dd>Rest Assured, Charles</dd>
+<dt>Build and run</dt><dd>TestNG, Maven, Jenkins, Docker, Linux</dd>
+<dt>Data</dt><dd>ETL testing, Informatica IICS, Kibana</dd></dl></div>
+<div><h2>Education and certifications</h2><dl>
+<dt>Biju Patnaik University of Technology</dt><dd>B.Tech</dd>
+<dt>Google Cloud</dt><dd>Introduction to Generative AI</dd>
+<dt>SkillUp</dt><dd>Vector Databases: An Introduction with Chroma DB</dd>
+<dt>University of Michigan</dt><dd>Programming for Everybody (Getting Started with Python)</dd></dl></div>
+</div>
+</section>
+</main>
+<footer><p>Want to talk? Message me on <a href="https://www.linkedin.com/in/akash-r-7a422117a/">LinkedIn</a>.</p></footer>
+</div>
+</body>
+</html>
