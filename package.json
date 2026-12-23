@@ -1,0 +1,15 @@
+{
+  "name": "portfolio-site",
+  "private": true,
+  "type": "module",
+  "description": "Source and checks for rajdakash.github.io",
+  "scripts": {
+    "start": "node tools/serve.js",
+    "test": "playwright test",
+    "status": "bash tools/status.sh"
+  },
+  "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.66.1"
+  }
+}

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found · Akash Raj</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="color-scheme" content="light dark">
+<style>
+@font-face{font-family:"Geist";src:url(/fonts/geist.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Geist Mono";src:url(/fonts/geist-mono.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{--bg:#fff;--surface:#fff;--ink:#0c0e13;--ink-2:#3a404b;--ink-3:#626978;--line:rgb(12 14 19/.09);--line-2:rgb(12 14 19/.2);--fail:#be2c1a;--fail-soft:#fdeae6;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#090a0d;--surface:#111318;--ink:#eef0f4;--ink-2:#c3c8d1;--ink-3:#979eab;--line:rgb(255 255 255/.09);--line-2:rgb(255 255 255/.2);--fail:#ff9280;--fail-soft:#34150f;color-scheme:dark}}
+*{box-sizing:border-box}
+body{display:grid;place-items:center;min-height:100vh;min-height:100dvh;margin:0;padding:24px;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.6 "Geist",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+main{width:min(100%,34rem)}
+.run{border:1px solid var(--line);border-radius:28px;background:var(--surface);overflow:hidden}
+.head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 18px;border-bottom:1px solid var(--line);color:var(--ink-3);font:500 .8125rem/1 "Geist Mono",ui-monospace,Menlo,monospace}
+.state{padding:6px 10px;border-radius:999px;background:var(--fail-soft);color:var(--fail)}
+.body{padding:28px 24px 30px}
+h1{margin:0;font-size:clamp(2rem,1.4rem + 3vw,3rem);line-height:1.04;letter-spacing:-.042em;font-weight:600;text-wrap:balance}
+p{margin:14px 0 0;color:var(--ink-2)}
+code{color:var(--fail);font:.875rem "Geist Mono",ui-monospace,Menlo,monospace}
+a.btn{display:inline-flex;align-items:center;height:48px;margin-top:26px;padding:0 22px;border-radius:999px;background:var(--ink);color:var(--bg);font-weight:550;text-decoration:none}
+a.btn:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+</style>
+</head>
+<body>
+<main>
+  <div class="run">
+    <div class="head"><span>page check</span><span class="state">1 failed</span></div>
+    <div class="body">
+      <h1>This page does not exist.</h1>
+      <p><code>Expected a page, received 404.</code></p>
+      <p>The link may be old, or the address may have a typo.</p>
+      <a class="btn" href="/">Back to the home page</a>
+    </div>
+  </div>
+</main>
+</body>
+</html>
