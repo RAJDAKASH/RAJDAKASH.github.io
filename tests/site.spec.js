@@ -85,6 +85,17 @@ test.describe('links', () => {
     }
   });
 
+  test('every picture loads, and the portrait is named', async ({ page }) => {
+    await open(page);
+    const pictures = page.locator('img');
+    expect(await pictures.count()).toBeGreaterThan(0);
+    for (const picture of await pictures.all()) {
+      await picture.scrollIntoViewIfNeeded();
+      await expect.poll(() => picture.evaluate((img) => img.complete && img.naturalWidth > 0), { message: await picture.getAttribute('src') }).toBe(true);
+    }
+    await expect(page.locator('.hero').getByRole('img', { name: 'Akash Raj' })).toBeVisible();
+  });
+
   test('an unknown address shows the 404 page with a way home', async ({ page }) => {
     const response = await page.goto('/no-such-page');
     expect(response.status()).toBe(404);
@@ -93,7 +104,7 @@ test.describe('links', () => {
   });
 
   test('the files that other sites ask for are there', async ({ request }) => {
-    for (const file of ['/preview.png', '/favicon.svg', '/robots.txt', '/sitemap.xml', '/fonts/geist.woff2']) {
+    for (const file of ['/preview.png', '/akash.jpg', '/favicon.svg', '/robots.txt', '/sitemap.xml', '/fonts/geist.woff2']) {
       expect((await request.get(file)).status(), file).toBe(200);
     }
   });

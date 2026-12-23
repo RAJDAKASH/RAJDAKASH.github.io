@@ -21,6 +21,7 @@ The site goes live only if its own checks pass.
 - The page never scrolls sideways, and it loads with no errors.
 - It is fully readable with JavaScript turned off.
 - Every link points somewhere real, and an unknown address shows the 404 page.
+- Every picture loads, and the portrait has a name for screen readers.
 - The theme button works and remembers the choice.
 - The bug-planting panel turns one suite red and then green again.
 - The headline numbers match what the page lists.

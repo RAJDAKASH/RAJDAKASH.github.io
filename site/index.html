@@ -26,7 +26,7 @@
 (function(){var d=document.documentElement;try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")d.setAttribute("data-theme",t)}catch(e){}if("IntersectionObserver" in window)d.className="js"})();
 </script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Akash Raj","url":"https://rajdakash.github.io/","jobTitle":"Senior SDET","worksFor":{"@type":"Organization","name":"Uniphore","url":"https://www.uniphore.com/"},"address":{"@type":"PostalAddress","addressLocality":"Bangalore","addressCountry":"IN"},"sameAs":["https://github.com/RAJDAKASH","https://www.linkedin.com/in/akash-r-7a422117a/"],"knowsAbout":["Test automation frameworks","Testing AI agents","Playwright","Cypress","API testing","Java","JavaScript","Python"]}
+{"@context":"https://schema.org","@type":"Person","name":"Akash Raj","url":"https://rajdakash.github.io/","image":"https://rajdakash.github.io/akash.jpg","jobTitle":"Senior SDET","worksFor":{"@type":"Organization","name":"Uniphore","url":"https://www.uniphore.com/"},"address":{"@type":"PostalAddress","addressLocality":"Bangalore","addressCountry":"IN"},"sameAs":["https://github.com/RAJDAKASH","https://www.linkedin.com/in/akash-r-7a422117a/"],"knowsAbout":["Test automation frameworks","Testing AI agents","Playwright","Cypress","API testing","Java","JavaScript","Python"]}
 </script>
 <style>
 @font-face{font-family:"Geist";src:url(fonts/geist.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
@@ -42,7 +42,7 @@
   --serif:"Instrument Serif",Georgia,"Times New Roman",serif;
   --ease:cubic-bezier(.2,.7,.2,1);
 
-  --bg:#fff;--bg-2:#f6f7f9;--surface:#fff;--surface-2:#f1f3f6;
+  --bg:#fff;--bg-2:#f6f7f9;--surface:#fff;--surface-2:#f1f3f6;--face:#eceef3;
   --ink:#0c0e13;--ink-2:#3a404b;--ink-3:#626978;
   --line:rgb(12 14 19/.09);--line-2:rgb(12 14 19/.2);
   --accent:#2545e8;--on-accent:#fff;--accent-soft:#ecefff;
@@ -53,7 +53,7 @@
   color-scheme:light;
 }
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]){
-  --bg:#090a0d;--bg-2:#0d0f13;--surface:#111318;--surface-2:#191c22;
+  --bg:#090a0d;--bg-2:#0d0f13;--surface:#111318;--surface-2:#191c22;--face:#d3d7df;
   --ink:#eef0f4;--ink-2:#c3c8d1;--ink-3:#979eab;
   --line:rgb(255 255 255/.09);--line-2:rgb(255 255 255/.2);
   --accent:#9aabff;--on-accent:#0a0c14;--accent-soft:#191f45;
@@ -64,7 +64,7 @@
   color-scheme:dark;
 }}
 :root[data-theme=dark]{
-  --bg:#090a0d;--bg-2:#0d0f13;--surface:#111318;--surface-2:#191c22;
+  --bg:#090a0d;--bg-2:#0d0f13;--surface:#111318;--surface-2:#191c22;--face:#d3d7df;
   --ink:#eef0f4;--ink-2:#c3c8d1;--ink-3:#979eab;
   --line:rgb(255 255 255/.09);--line-2:rgb(255 255 255/.2);
   --accent:#9aabff;--on-accent:#0a0c14;--accent-soft:#191f45;
@@ -125,6 +125,10 @@ svg{display:block}
 .hero{position:relative;display:grid;gap:48px;padding-block:clamp(44px,7vw,96px) clamp(40px,6vw,72px)}
 .hero::before{content:"";position:absolute;z-index:-1;inset:-140px calc(50% - 50vw) 0;background:radial-gradient(620px 340px at 76% 34%,var(--glow),transparent 70%),radial-gradient(var(--line-2) 1px,transparent 1.4px) 50% 0/26px 26px;-webkit-mask-image:linear-gradient(#000 20%,transparent 92%);mask-image:linear-gradient(#000 20%,transparent 92%);pointer-events:none}
 @media (min-width:1020px){.hero{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:64px;align-items:center}.hero h1{font-size:clamp(3.4rem,.4rem + 5.2vw,5.15rem)}}
+.who{display:flex;align-items:center;gap:14px}
+.face{flex:none;display:block;width:52px;height:52px;border-radius:50%;overflow:hidden;isolation:isolate;background:var(--face);box-shadow:0 0 0 1px var(--line-2),0 0 0 4px var(--bg),0 0 0 5px var(--line)}
+.face img{display:block;width:100%;height:100%;object-fit:cover;mix-blend-mode:multiply}
+.face.lg{width:88px;height:88px}
 .pill{display:inline-flex;align-items:center;gap:10px;padding:7px 14px 7px 11px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink-2);font-size:.875rem;font-weight:500;line-height:1.2}
 .pill i{flex:none;width:8px;height:8px;border-radius:50%;background:var(--pass);box-shadow:0 0 0 4px var(--pass-soft)}
 h1{margin-top:24px;font-size:clamp(2.7rem,1.3rem + 5.4vw,5.15rem);line-height:.99;letter-spacing:-.046em;font-weight:600;text-wrap:balance}
@@ -309,6 +313,7 @@ h3{font-size:1.5rem;line-height:1.15;letter-spacing:-.03em;font-weight:600}
 .contact{position:relative;display:grid;gap:30px;padding:clamp(32px,6vw,76px);border-radius:var(--r-xl);background:var(--ink);color:var(--bg);overflow:hidden;isolation:isolate}
 .contact::before{content:"";position:absolute;z-index:-1;inset:0;background:radial-gradient(520px 300px at 88% 0%,color-mix(in srgb,var(--accent) 60%,transparent),transparent 70%),radial-gradient(color-mix(in srgb,var(--bg) 22%,transparent) 1px,transparent 1.4px) 0 0/26px 26px;opacity:.55}
 .contact h2{max-width:15em}
+.contact .face{box-shadow:0 0 0 1px color-mix(in srgb,var(--bg) 30%,transparent),0 0 0 5px color-mix(in srgb,var(--bg) 10%,transparent)}
 .contact p{max-width:34em;color:color-mix(in srgb,var(--bg) 78%,var(--ink));font-size:1.125rem}
 .contact .btn{background:transparent;border-color:color-mix(in srgb,var(--bg) 36%,transparent);color:var(--bg)}
 .contact .btn:hover{border-color:var(--bg)}
@@ -358,7 +363,10 @@ footer a{text-underline-offset:.22em}
 <div class="wrap">
 <div class="hero">
   <div>
-    <p class="pill" data-r><i></i>Senior SDET at Uniphore · Bangalore</p>
+    <div class="who" data-r>
+      <span class="face"><img src="akash.jpg" width="52" height="52" alt="Akash Raj"></span>
+      <p class="pill"><i></i>Senior SDET at Uniphore · Bangalore</p>
+    </div>
     <h1 data-r style="--i:1">I test AI agents and build the frameworks teams <em>rely on.</em></h1>
     <p class="lead" data-r style="--i:2">I'm Akash Raj. I own my team's automation framework: its design, its shared components, and the skills that let everyone contribute. The work spans UI and API automation for agentic applications.</p>
     <div class="cta" data-r style="--i:3">
@@ -622,6 +630,7 @@ footer a{text-underline-offset:.22em}
 <section id="contact" aria-labelledby="h-contact">
 <div class="wrap">
   <div class="contact" data-r>
+    <span class="face lg"><img src="akash.jpg" width="88" height="88" alt=""></span>
     <h2 id="h-contact">Building a framework your whole team <em>can use?</em></h2>
     <p>I'm glad to talk about automation frameworks, shared tooling and testing AI agents.</p>
     <div class="cta" style="margin:0">
